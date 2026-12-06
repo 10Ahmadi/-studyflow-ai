@@ -1,8 +1,7 @@
 __pycache__/
 *.py[cod]
+studyflow_data.json
 .venv/
 venv/
 .env
-studyflow_data.json
 .pytest_cache/
-.coverage
